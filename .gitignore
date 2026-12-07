@@ -1,0 +1,7 @@
+media/*
+!media/credits.md
+__pycache__/
+*.tmp
+preview_*.jpg
+video_noaudio.mp4
+audio_mix.wav
